@@ -1,38 +1,38 @@
 {
- "actualizado_utc": "2026-12-03T17:33:11.901098+00:00",
+ "actualizado_utc": "2026-12-03T17:44:11.377965+00:00",
  "stale": [],
  "XRP": {
-  "precio": 0.8698,
-  "cambio_24h_pct": -7.35,
+  "precio": 0.8676,
+  "cambio_24h_pct": -7.51,
   "historia_d0": 0.9395,
   "historia_d1": 0.943,
   "historia_d2": 0.9474,
   "historia_d3": 0.9273,
-  "historia_d4": 0.8698
+  "historia_d4": 0.8676
  },
  "SOL": {
-  "precio": 68.05,
-  "cambio_24h_pct": -5.94
+  "precio": 68.33,
+  "cambio_24h_pct": -5.4
  },
  "NVDA": {
-  "precio": 151.3,
-  "cambio_dia_pct": 0.94,
+  "precio": 151.18,
+  "cambio_dia_pct": 0.86,
   "historia_d0": 150.25,
   "historia_d1": 152.31,
   "historia_d2": 156.42,
   "historia_d3": 151.72,
-  "historia_d4": 151.35
+  "historia_d4": 151.18
  },
  "XTB.WA": {
   "precio": 115.16,
   "cambio_dia_pct": -6.47
  },
  "KSPI": {
-  "precio": 90.52,
-  "cambio_dia_pct": -0.4
+  "precio": 90.76,
+  "cambio_dia_pct": -0.14
  },
  "GOOGL": {
-  "precio": 291.28,
-  "cambio_dia_pct": 0.52
+  "precio": 291.67,
+  "cambio_dia_pct": 0.66
  }
 }
