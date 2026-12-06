@@ -1,18 +1,18 @@
 {
- "actualizado_utc": "2026-12-06T06:04:03.025095+00:00",
+ "actualizado_utc": "2026-12-06T06:15:03.077423+00:00",
  "stale": [],
  "XRP": {
-  "precio": 0.7413,
-  "cambio_24h_pct": 0.68,
+  "precio": 0.741,
+  "cambio_24h_pct": -0.28,
   "historia_d0": 0.9273,
   "historia_d1": 0.8506,
   "historia_d2": 0.7356,
   "historia_d3": 0.738,
-  "historia_d4": 0.7412
+  "historia_d4": 0.7409
  },
  "SOL": {
-  "precio": 58.83,
-  "cambio_24h_pct": 2.96
+  "precio": 58.92,
+  "cambio_24h_pct": 2.11
  },
  "NVDA": {
   "precio": 138.81,
